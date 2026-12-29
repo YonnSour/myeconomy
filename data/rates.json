@@ -1,11 +1,17 @@
 {
-  "status": "snapshot",
-  "source": "Snapshot Default (belum ditarik GitHub Actions)",
-  "date": "2026-12-28",
-  "updatedAt": null,
-  "usdIdr": 18439,
-  "prevUsdIdr": null,
-  "changePct": null,
-  "cross": {},
-  "note": "Nilai EUR, SGD, JPY, CNY, GBP akan terisi otomatis saat .github/workflows/update-data.yml dijalankan."
+  "status": "live",
+  "source": "open.er-api.com",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T04:28:21Z",
+  "usdIdr": 18462,
+  "prevUsdIdr": 18439,
+  "changePct": 0.125,
+  "cross": {
+    "EUR": 19715,
+    "SGD": 14189,
+    "JPY": 113.56,
+    "CNY": 2759,
+    "GBP": 23583
+  },
+  "note": "Diperbarui otomatis oleh GitHub Actions via open.er-api.com."
 }

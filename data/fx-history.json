@@ -1,13 +1,18 @@
 {
-  "status": "snapshot",
-  "updatedAt": null,
+  "status": "live",
+  "updatedAt": "2026-12-29T04:28:21Z",
   "maxPoints": 30,
   "points": [
     {
       "date": "2026-12-28",
       "usdIdr": 18439,
       "source": "snapshot"
+    },
+    {
+      "date": "2026-12-29",
+      "usdIdr": 18462,
+      "source": "live"
     }
   ],
-  "note": "Titik harian bertambah otomatis (hingga 30 hari terakhir) setiap kali bot GitHub Actions berjalan."
+  "note": "Riwayat kurs harian USD/IDR (WIB) untuk grafik tren di tab Global."
 }
