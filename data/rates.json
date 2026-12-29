@@ -1,0 +1,11 @@
+{
+  "status": "snapshot",
+  "source": "Snapshot Default (belum ditarik GitHub Actions)",
+  "date": "2026-12-28",
+  "updatedAt": null,
+  "usdIdr": 18439,
+  "prevUsdIdr": null,
+  "changePct": null,
+  "cross": {},
+  "note": "Nilai EUR, SGD, JPY, CNY, GBP akan terisi otomatis saat .github/workflows/update-data.yml dijalankan."
+}
