@@ -1,0 +1,13 @@
+{
+  "status": "snapshot",
+  "updatedAt": null,
+  "maxPoints": 30,
+  "points": [
+    {
+      "date": "2026-12-28",
+      "usdIdr": 18439,
+      "source": "snapshot"
+    }
+  ],
+  "note": "Titik harian bertambah otomatis (hingga 30 hari terakhir) setiap kali bot GitHub Actions berjalan."
+}

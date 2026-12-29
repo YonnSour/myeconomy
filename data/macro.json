@@ -1,0 +1,18 @@
+{
+  "status": "snapshot",
+  "updatedAt": null,
+  "fed": "4,00% – 4,25%",
+  "infAS": 3.7,
+  "infRI": 3.01,
+  "biRate": 6.25,
+  "pdb": 5.47,
+  "unemp": 4.75,
+  "pmi": 54.8,
+  "cadev": 147.9,
+  "sources": {
+    "fed": "Snapshot Des 2026 (bisa diotomatiskan dengan FRED_API_KEY di GitHub Secrets)",
+    "infAS": "Snapshot Des 2026 (bisa diotomatiskan dengan FRED_API_KEY di GitHub Secrets)",
+    "indonesia": "Snapshot Des 2026 (edit manual di data/macro.json sesuai rilis resmi BPS/BI)"
+  },
+  "note": "Tidak ada angka live yang dipalsukan. Saat FRED_API_KEY belum dipasang di GitHub Secrets, file ini dipertahankan apa adanya."
+}
