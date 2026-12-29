@@ -1,0 +1,46 @@
+name: Validasi Kode My Economy
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python 3 & Node.js
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Cek JSON (manifest.json & data/*.json)
+        run: |
+          python3 -c "import json, pathlib; files = [pathlib.Path('manifest.json'), *sorted(pathlib.Path('data').glob('*.json'))]; [json.loads(p.read_text(encoding='utf-8')) for p in files]; print(f'OK: {len(files)} file JSON valid')"
+
+      - name: Cek sintaks Python (scripts/update_data.py)
+        run: python3 -m py_compile scripts/update_data.py
+
+      - name: Cek sintaks semua blok JavaScript inline di index.html
+        run: |
+          node -e "
+            const fs = require('fs');
+            const cp = require('child_process');
+            const html = fs.readFileSync('index.html', 'utf8');
+            const blocks = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+            console.log('Jumlah blok <script>:', blocks.length);
+            blocks.forEach((m, i) => {
+              const tmp = '/tmp/chk_' + i + '.js';
+              fs.writeFileSync(tmp, m[1], 'utf8');
+              cp.execFileSync('node', ['--check', tmp], { stdio: 'inherit' });
+            });
+            console.log('Semua blok <script> lolos node --check.');
+          "
