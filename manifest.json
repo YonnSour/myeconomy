@@ -1,0 +1,75 @@
+{
+  "name": "My Economy - Dashboard, Literasi & Simulator Ekonomi",
+  "short_name": "My Economy",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#065f46",
+  "description": "My Economy v1.9.3: Siap GitHub Pages + Auto-Update data/*.json (Kurs, Makro/The Fed & Berita), Baca Lisan & Vonis Dinamis, 20 Rumus, 51 Flashcard & 36 Kuis Pro.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "orientation": "any",
+  "scope": "./",
+  "shortcuts": [
+    {
+      "name": "Supply, Demand & DWL",
+      "short_name": "Mikro v1.9.3",
+      "url": "./index.html#sd"
+    },
+    {
+      "name": "Makro Lanjutan & 20 Rumus",
+      "short_name": "Makro v1.9.3",
+      "url": "./index.html#opsic"
+    },
+    {
+      "name": "Ekonomi Global & Kurs",
+      "short_name": "Global",
+      "url": "./index.html#global"
+    },
+    {
+      "name": "Kalkulator UMKM & Gaji Riil",
+      "short_name": "Alat",
+      "url": "./index.html#inflasi"
+    },
+    {
+      "name": "Lab Kebijakan & Berita",
+      "short_name": "Lab",
+      "url": "./index.html#lab"
+    },
+    {
+      "name": "51 Flashcard & 36 Kuis Pro",
+      "short_name": "Kuis",
+      "url": "./index.html#glosarium"
+    },
+    {
+      "name": "Beranda",
+      "short_name": "Beranda",
+      "url": "./index.html#home"
+    }
+  ],
+  "version": "1.9.3"
+}
