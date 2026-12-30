@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-29T13:55:57Z",
+  "updatedAt": "2026-12-30T01:56:14Z",
   "maxPoints": 30,
   "points": [
     {
@@ -11,6 +11,11 @@
     {
       "date": "2026-12-29",
       "usdIdr": 18462,
+      "source": "live"
+    },
+    {
+      "date": "2026-12-30",
+      "usdIdr": 18471,
       "source": "live"
     }
   ],

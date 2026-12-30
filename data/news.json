@@ -1,72 +1,10 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-29T13:55:57Z",
+  "updatedAt": "2026-12-30T01:56:14Z",
   "sources": [
-    "Federal Reserve — Monetary Press Releases",
-    "Federal Reserve — All Press Releases"
+    "Federal Reserve — Monetary Press Releases"
   ],
   "items": [
-    {
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "publishedAt": "2026-12-21T21:00:00Z",
-      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement...",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "publishedAt": "2026-12-17T20:30:00Z",
-      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "tags": [
-        "The Fed",
-        "Kurs"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "publishedAt": "2026-12-17T16:00:00Z",
-      "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "publishedAt": "2026-12-17T16:00:00Z",
-      "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "publishedAt": "2026-12-11T16:00:00Z",
-      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "publishedAt": "2026-12-10T16:45:00Z",
-      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "tags": [
-        "The Fed"
-      ]
-    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "source": "Federal Reserve — Monetary Press Releases",
@@ -88,83 +26,11 @@
       ]
     },
     {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "publishedAt": "2026-12-04T21:30:00Z",
-      "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "publishedAt": "2026-12-01T21:00:00Z",
-      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "publishedAt": "2026-11-25T20:00:00Z",
-      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "tags": [
-        "The Fed",
-        "Kurs"
-      ]
-    },
-    {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "publishedAt": "2026-11-25T20:00:00Z",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "tags": [
-        "The Fed",
-        "Kurs"
-      ]
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "source": "Federal Reserve — Monetary Press Releases",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "publishedAt": "2026-11-24T19:00:00Z",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-      "publishedAt": "2026-11-20T21:15:00Z",
-      "summary": "Federal Reserve announces College Fed Challenge winners",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-      "publishedAt": "2026-11-20T15:00:00Z",
-      "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "publishedAt": "2026-11-19T16:00:00Z",
-      "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
       "tags": [
         "The Fed"
       ]
@@ -180,31 +46,111 @@
       ]
     },
     {
-      "title": "Agencies extend comment period for proposed third-party risk management guidance",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-      "publishedAt": "2026-11-13T21:15:00Z",
-      "summary": "Agencies extend comment period for proposed third-party risk management guidance",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-      "publishedAt": "2026-11-12T18:30:00Z",
-      "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
       "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "source": "Federal Reserve — Monetary Press Releases",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "publishedAt": "2026-11-12T17:45:00Z",
       "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "publishedAt": "2026-10-28T18:00:00Z",
+      "summary": "Federal Reserve issues FOMC statement",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+      "publishedAt": "2026-10-13T18:00:00Z",
+      "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+      "publishedAt": "2026-10-07T18:00:00Z",
+      "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "publishedAt": "2026-09-16T18:00:00Z",
+      "summary": "Federal Reserve issues FOMC statement",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+      "publishedAt": "2026-09-16T18:00:00Z",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
+      "publishedAt": "2026-08-25T18:00:00Z",
+      "summary": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
+      "publishedAt": "2026-08-19T18:00:00Z",
+      "summary": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+      "publishedAt": "2026-07-29T18:00:00Z",
+      "summary": "Federal Reserve issues FOMC statement",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
+      "publishedAt": "2026-07-14T18:00:00Z",
+      "summary": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+      "tags": [
+        "The Fed"
+      ]
+    },
+    {
+      "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
+      "publishedAt": "2026-07-09T19:00:00Z",
+      "summary": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
       "tags": [
         "The Fed"
       ]
