@@ -1,11 +1,21 @@
 {
   "status": "live",
-  "updatedAt": "2026-12-30T13:55:22Z",
+  "updatedAt": "2026-12-31T01:54:39Z",
   "sources": [
     "Federal Reserve — Monetary Press Releases",
     "Federal Reserve — All Press Releases"
   ],
   "items": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "source": "Federal Reserve — Monetary Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "tags": [
+        "The Fed"
+      ]
+    },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "source": "Federal Reserve — All Press Releases",
@@ -118,22 +128,22 @@
       ]
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "publishedAt": "2026-11-25T20:00:00Z",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "tags": [
         "The Fed",
         "Kurs"
       ]
     },
     {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "publishedAt": "2026-11-25T20:00:00Z",
-      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "tags": [
         "The Fed",
         "Kurs"
@@ -195,16 +205,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
       "publishedAt": "2026-11-13T21:15:00Z",
       "summary": "Agencies extend comment period for proposed third-party risk management guidance",
-      "tags": [
-        "The Fed"
-      ]
-    },
-    {
-      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "source": "Federal Reserve — All Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-      "publishedAt": "2026-11-12T18:30:00Z",
-      "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
       "tags": [
         "The Fed"
       ]
