@@ -1,17 +1,17 @@
 {
   "status": "live",
   "source": "open.er-api.com",
-  "date": "2026-12-31",
-  "updatedAt": "2026-12-31T13:55:55Z",
-  "usdIdr": 18499,
-  "prevUsdIdr": 18471,
-  "changePct": 0.152,
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T01:59:40Z",
+  "usdIdr": 18497,
+  "prevUsdIdr": 18499,
+  "changePct": -0.011,
   "cross": {
-    "EUR": 19615,
-    "SGD": 14206,
-    "JPY": 113.86,
+    "EUR": 19555,
+    "SGD": 14193,
+    "JPY": 113.66,
     "CNY": 2771,
-    "GBP": 23509
+    "GBP": 23481
   },
   "note": "Diperbarui otomatis oleh GitHub Actions via open.er-api.com."
 }
